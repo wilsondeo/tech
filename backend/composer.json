@@ -1,0 +1,26 @@
+{
+    "name": "shopeasy/backend",
+    "description": "ShopEasy E-commerce Backend API",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "ShopEasy\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php -l api/*.php",
+        "setup": "php -r \"echo 'Setting up ShopEasy Backend...' . PHP_EOL;\""
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+} 
